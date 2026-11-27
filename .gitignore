@@ -1,0 +1,85 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node.js / React
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Java / Spring Boot
+*.class
+*.jar
+*.war
+target/
+.gradle/
+build/
+hs_err_pid*
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+env/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Audio uploads, generated transcripts/media, and local model caches
+uploads/
+media/
+audio/
+models/
+model-cache/
+
+# Local database/data files
+*.sqlite
+*.sqlite3
+*.db
+data/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# IDEs and operating systems
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# PostgreSQL credentials
+/pgpass.conf
+/.pgpass
+
+# PostgreSQL dumps and backups
+*.dump
+*.backup
+*.sql.gz
+
+# Local PostgreSQL data directories
+/pgdata/
+/postgres-data/
+
+# Local PostgreSQL configuration and client history
+/postgresql.conf
+/pg_hba.conf
+/.psql_history
